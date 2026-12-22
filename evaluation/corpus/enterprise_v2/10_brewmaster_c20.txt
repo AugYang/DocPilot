@@ -1,0 +1,21 @@
+【Synthetic Benchmark / 非真实业务数据】
+
+# BrewMaster C20 咖啡机
+
+本文档仅用于 DocPilot Enterprise Benchmark V2 检索实验。
+
+## 核心规则
+
+SKU BM-C20-SLV 为银色版本，水箱容量 1.5 升。
+
+## 操作说明
+
+客服应先核对用户、订单或产品标识，再依据本页明确规则答复。
+
+## 补充规则
+
+BrewMaster C20 兼容直径 54 毫米粉碗，不兼容胶囊咖啡。
+
+## 版本
+
+基准版本：2.0.0。

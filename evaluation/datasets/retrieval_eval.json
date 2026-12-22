@@ -1,0 +1,119 @@
+{
+  "name": "docpilot_synthetic_clothing_v1",
+  "description": "Synthetic retrieval benchmark derived only from src/rag/test_knowledge.txt.",
+  "benchmark_type": "synthetic",
+  "evaluation_level": "document",
+  "corpus": [
+    {
+      "source": "size_guide.txt",
+      "path": "evaluation/corpus/synthetic_clothing/size_guide.txt",
+      "document_id": "a78aacaec983064f8b1602c112711de7"
+    },
+    {
+      "source": "size_disclaimer.txt",
+      "path": "evaluation/corpus/synthetic_clothing/size_disclaimer.txt",
+      "document_id": "e43961db8cb78a551551627ddff9033e"
+    },
+    {
+      "source": "shipping_policy.txt",
+      "path": "evaluation/corpus/synthetic_clothing/shipping_policy.txt",
+      "document_id": "7226a312bb7a928cf5dfcf2d2c6869c2"
+    },
+    {
+      "source": "return_policy.txt",
+      "path": "evaluation/corpus/synthetic_clothing/return_policy.txt",
+      "document_id": "a6e773a77b4aafe5f86b258b13c54974"
+    },
+    {
+      "source": "support_hours.txt",
+      "path": "evaluation/corpus/synthetic_clothing/support_hours.txt",
+      "document_id": "4d7e4d781ffe996dfd9f815ee12c60a2"
+    }
+  ],
+  "samples": [
+    {
+      "question": "体重 100 斤建议穿什么尺码？",
+      "relevant_document_ids": ["a78aacaec983064f8b1602c112711de7"],
+      "relevant_chunk_ids": ["a78aacaec983064f8b1602c112711de7:0"],
+      "category": "size"
+    },
+    {
+      "question": "体重 180 斤推荐哪个尺码？",
+      "relevant_document_ids": ["a78aacaec983064f8b1602c112711de7"],
+      "relevant_chunk_ids": ["a78aacaec983064f8b1602c112711de7:0"],
+      "category": "size"
+    },
+    {
+      "question": "200 斤应该选择几 XL？",
+      "relevant_document_ids": ["a78aacaec983064f8b1602c112711de7"],
+      "relevant_chunk_ids": ["a78aacaec983064f8b1602c112711de7:0"],
+      "category": "size"
+    },
+    {
+      "question": "尺码除了体重还要参考哪些身体数据？",
+      "relevant_document_ids": ["e43961db8cb78a551551627ddff9033e"],
+      "relevant_chunk_ids": ["e43961db8cb78a551551627ddff9033e:0"],
+      "category": "size_limitations"
+    },
+    {
+      "question": "尺码推荐是正式标准还是模拟数据？",
+      "relevant_document_ids": ["e43961db8cb78a551551627ddff9033e"],
+      "relevant_chunk_ids": ["e43961db8cb78a551551627ddff9033e:0"],
+      "category": "size_limitations"
+    },
+    {
+      "question": "订单金额达到多少可以包邮？",
+      "relevant_document_ids": ["7226a312bb7a928cf5dfcf2d2c6869c2"],
+      "relevant_chunk_ids": ["7226a312bb7a928cf5dfcf2d2c6869c2:0"],
+      "category": "shipping"
+    },
+    {
+      "question": "普通配送需要几个工作日？",
+      "relevant_document_ids": ["7226a312bb7a928cf5dfcf2d2c6869c2"],
+      "relevant_chunk_ids": ["7226a312bb7a928cf5dfcf2d2c6869c2:0"],
+      "category": "shipping"
+    },
+    {
+      "question": "加急配送多久能到？",
+      "relevant_document_ids": ["7226a312bb7a928cf5dfcf2d2c6869c2"],
+      "relevant_chunk_ids": ["7226a312bb7a928cf5dfcf2d2c6869c2:0"],
+      "category": "shipping"
+    },
+    {
+      "question": "签收后多少天内支持退换货？",
+      "relevant_document_ids": ["a6e773a77b4aafe5f86b258b13c54974"],
+      "relevant_chunk_ids": ["a6e773a77b4aafe5f86b258b13c54974:0"],
+      "category": "returns"
+    },
+    {
+      "question": "退货时商品和吊牌需要保持什么状态？",
+      "relevant_document_ids": ["a6e773a77b4aafe5f86b258b13c54974"],
+      "relevant_chunk_ids": ["a6e773a77b4aafe5f86b258b13c54974:0"],
+      "category": "returns"
+    },
+    {
+      "question": "工作日人工客服几点上班和下班？",
+      "relevant_document_ids": ["4d7e4d781ffe996dfd9f815ee12c60a2"],
+      "relevant_chunk_ids": ["4d7e4d781ffe996dfd9f815ee12c60a2:0"],
+      "category": "support"
+    },
+    {
+      "question": "周末和节假日有人工客服吗？",
+      "relevant_document_ids": ["4d7e4d781ffe996dfd9f815ee12c60a2"],
+      "relevant_chunk_ids": ["4d7e4d781ffe996dfd9f815ee12c60a2:0"],
+      "category": "support"
+    },
+    {
+      "question": "买衣服前如何获得尺码建议并确认是否适合自己？",
+      "relevant_document_ids": [
+        "a78aacaec983064f8b1602c112711de7",
+        "e43961db8cb78a551551627ddff9033e"
+      ],
+      "relevant_chunk_ids": [
+        "a78aacaec983064f8b1602c112711de7:0",
+        "e43961db8cb78a551551627ddff9033e:0"
+      ],
+      "category": "multi_document"
+    }
+  ]
+}

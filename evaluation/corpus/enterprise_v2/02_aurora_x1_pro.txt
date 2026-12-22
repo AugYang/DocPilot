@@ -1,0 +1,21 @@
+【Synthetic Benchmark / 非真实业务数据】
+
+# Aurora X1 Pro 手机
+
+本文档仅用于 DocPilot Enterprise Benchmark V2 检索实验。
+
+## 核心规则
+
+SKU AX1P-256-BLK 对应曜石黑 256GB Pro 版本，模拟售价 4299 元。
+
+## 操作说明
+
+客服应先核对用户、订单或产品标识，再依据本页明确规则答复。
+
+## 补充规则
+
+Aurora X1 Pro 支持 65W 有线快充和 15W 无线充电。
+
+## 版本
+
+基准版本：2.0.0。

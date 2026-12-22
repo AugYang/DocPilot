@@ -1,0 +1,1033 @@
+{
+  "name": "docpilot_enterprise_benchmark_v2",
+  "version": "2.0.0",
+  "description": "Deterministic synthetic enterprise retrieval benchmark; not production data.",
+  "benchmark_type": "synthetic",
+  "evaluation_level": "document",
+  "chunking": {
+    "chunk_size": 1000,
+    "chunk_overlap": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ".",
+      "!",
+      "?",
+      "。",
+      "！",
+      "？",
+      " ",
+      ""
+    ]
+  },
+  "corpus": [
+    {
+      "source": "01_aurora_x1.txt",
+      "path": "evaluation/corpus/enterprise_v2/01_aurora_x1.txt",
+      "document_id": "bd23f03ba67363866307394c76b0e632",
+      "category": "product_sku",
+      "title": "Aurora X1 手机"
+    },
+    {
+      "source": "02_aurora_x1_pro.txt",
+      "path": "evaluation/corpus/enterprise_v2/02_aurora_x1_pro.txt",
+      "document_id": "bbb5604e8ff5306613fca43a26d364c6",
+      "category": "product_sku",
+      "title": "Aurora X1 Pro 手机"
+    },
+    {
+      "source": "03_novabook_n14.txt",
+      "path": "evaluation/corpus/enterprise_v2/03_novabook_n14.txt",
+      "document_id": "fde0f72b2efc7daea5dc6bd9e95cb7f6",
+      "category": "product_sku",
+      "title": "NovaBook N14 笔记本"
+    },
+    {
+      "source": "04_novabook_n14_air.txt",
+      "path": "evaluation/corpus/enterprise_v2/04_novabook_n14_air.txt",
+      "document_id": "3ae6e9bf4f74887c77cc722de59757da",
+      "category": "product_sku",
+      "title": "NovaBook N14 Air 笔记本"
+    },
+    {
+      "source": "05_sonicpods_s2.txt",
+      "path": "evaluation/corpus/enterprise_v2/05_sonicpods_s2.txt",
+      "document_id": "0e35027c4527cb003408f3104a1defd7",
+      "category": "product_sku",
+      "title": "SonicPods S2 耳机"
+    },
+    {
+      "source": "06_sonicpods_s2_pro.txt",
+      "path": "evaluation/corpus/enterprise_v2/06_sonicpods_s2_pro.txt",
+      "document_id": "9830811ea94215d3605d6af115c3d9ef",
+      "category": "product_sku",
+      "title": "SonicPods S2 Pro 耳机"
+    },
+    {
+      "source": "07_airpure_ap300.txt",
+      "path": "evaluation/corpus/enterprise_v2/07_airpure_ap300.txt",
+      "document_id": "abd820aae68b0ff56faaea882e826458",
+      "category": "product_sku",
+      "title": "AirPure AP-300 空气净化器"
+    },
+    {
+      "source": "08_airpure_filter.txt",
+      "path": "evaluation/corpus/enterprise_v2/08_airpure_filter.txt",
+      "document_id": "5dc65a2d92ead1aad727d1ffa9652c26",
+      "category": "inventory",
+      "title": "AirPure 替换滤芯"
+    },
+    {
+      "source": "09_mixpro_mx700.txt",
+      "path": "evaluation/corpus/enterprise_v2/09_mixpro_mx700.txt",
+      "document_id": "06192f2c48573d655515f2aa3f3ddcea",
+      "category": "product_sku",
+      "title": "MixPro MX-700 料理机"
+    },
+    {
+      "source": "10_brewmaster_c20.txt",
+      "path": "evaluation/corpus/enterprise_v2/10_brewmaster_c20.txt",
+      "document_id": "207257771d1c6cf79367477bf86c26cb",
+      "category": "product_sku",
+      "title": "BrewMaster C20 咖啡机"
+    },
+    {
+      "source": "11_order_cutoff.txt",
+      "path": "evaluation/corpus/enterprise_v2/11_order_cutoff.txt",
+      "document_id": "521599faf70d4bd799206a939d9e9752",
+      "category": "order_processing",
+      "title": "订单截单规则"
+    },
+    {
+      "source": "12_order_cancellation.txt",
+      "path": "evaluation/corpus/enterprise_v2/12_order_cancellation.txt",
+      "document_id": "487bde55abbb38efb1995e2ef402568c",
+      "category": "order_processing",
+      "title": "订单取消规则"
+    },
+    {
+      "source": "13_preorder.txt",
+      "path": "evaluation/corpus/enterprise_v2/13_preorder.txt",
+      "document_id": "79f8cac67eca3951ea12f0adaf00d553",
+      "category": "order_processing",
+      "title": "预售订单规则"
+    },
+    {
+      "source": "14_invoice.txt",
+      "path": "evaluation/corpus/enterprise_v2/14_invoice.txt",
+      "document_id": "194e4206e348956bc0d09223d33497a6",
+      "category": "order_processing",
+      "title": "电子发票规则"
+    },
+    {
+      "source": "15_standard_shipping.txt",
+      "path": "evaluation/corpus/enterprise_v2/15_standard_shipping.txt",
+      "document_id": "505659f3ce16f989f44a843eb58bc619",
+      "category": "shipping",
+      "title": "标准配送政策"
+    },
+    {
+      "source": "16_express_shipping.txt",
+      "path": "evaluation/corpus/enterprise_v2/16_express_shipping.txt",
+      "document_id": "b7af704fc2adb799cd8adbae5ebd2fb1",
+      "category": "shipping",
+      "title": "加急配送政策"
+    },
+    {
+      "source": "17_cold_chain.txt",
+      "path": "evaluation/corpus/enterprise_v2/17_cold_chain.txt",
+      "document_id": "53f563becbc450538e3af1e3d9173cbb",
+      "category": "shipping",
+      "title": "冷链配送政策"
+    },
+    {
+      "source": "18_international_shipping.txt",
+      "path": "evaluation/corpus/enterprise_v2/18_international_shipping.txt",
+      "document_id": "4a2a9aa675a26c9ba75968f06837fc60",
+      "category": "shipping",
+      "title": "跨境配送政策"
+    },
+    {
+      "source": "19_general_returns.txt",
+      "path": "evaluation/corpus/enterprise_v2/19_general_returns.txt",
+      "document_id": "6ea595ac8f9e78a2ee13e99db612c3b0",
+      "category": "returns",
+      "title": "普通商品退货规则"
+    },
+    {
+      "source": "20_electronics_returns.txt",
+      "path": "evaluation/corpus/enterprise_v2/20_electronics_returns.txt",
+      "document_id": "b93747cc9e7eeb4a2c5aaa84965bbefc",
+      "category": "returns",
+      "title": "电子产品退货规则"
+    },
+    {
+      "source": "21_beauty_returns.txt",
+      "path": "evaluation/corpus/enterprise_v2/21_beauty_returns.txt",
+      "document_id": "1d0698e21a8cbf6170692d3c95e3f5ce",
+      "category": "returns",
+      "title": "美妆商品退货规则"
+    },
+    {
+      "source": "22_repair_service.txt",
+      "path": "evaluation/corpus/enterprise_v2/22_repair_service.txt",
+      "document_id": "937811de9dfa75d956d037077c4b106f",
+      "category": "after_sales",
+      "title": "维修服务流程"
+    },
+    {
+      "source": "23_warranty.txt",
+      "path": "evaluation/corpus/enterprise_v2/23_warranty.txt",
+      "document_id": "58196dedc6f0a104fc614ce8dae35e9f",
+      "category": "after_sales",
+      "title": "产品保修政策"
+    },
+    {
+      "source": "24_silver_membership.txt",
+      "path": "evaluation/corpus/enterprise_v2/24_silver_membership.txt",
+      "document_id": "0faaa40a8178020f7549de9d3711dbc7",
+      "category": "membership",
+      "title": "银卡会员权益"
+    },
+    {
+      "source": "25_gold_membership.txt",
+      "path": "evaluation/corpus/enterprise_v2/25_gold_membership.txt",
+      "document_id": "82bf21992f4448f3f4075477ef17be36",
+      "category": "membership",
+      "title": "金卡会员权益"
+    },
+    {
+      "source": "26_new_user_coupon.txt",
+      "path": "evaluation/corpus/enterprise_v2/26_new_user_coupon.txt",
+      "document_id": "01125418894a69fabcb58a44640d88b8",
+      "category": "promotion",
+      "title": "新用户优惠券"
+    },
+    {
+      "source": "27_category_coupon.txt",
+      "path": "evaluation/corpus/enterprise_v2/27_category_coupon.txt",
+      "document_id": "65bcc76c220a741eecaf64c731dd42a9",
+      "category": "promotion",
+      "title": "品类优惠券"
+    },
+    {
+      "source": "28_payment_refund.txt",
+      "path": "evaluation/corpus/enterprise_v2/28_payment_refund.txt",
+      "document_id": "7c54bcebe31c460cfd72f69e373e41d7",
+      "category": "payment",
+      "title": "支付与退款时效"
+    },
+    {
+      "source": "29_inventory_reservation.txt",
+      "path": "evaluation/corpus/enterprise_v2/29_inventory_reservation.txt",
+      "document_id": "2f825365bd4905aec2ff851f88207361",
+      "category": "inventory",
+      "title": "库存预留规则"
+    },
+    {
+      "source": "30_customer_sop.txt",
+      "path": "evaluation/corpus/enterprise_v2/30_customer_sop.txt",
+      "document_id": "0bc11b6e0166622d9b8e6e31cbcf6c66",
+      "category": "customer_service",
+      "title": "客服升级处理规范"
+    }
+  ],
+  "samples": [
+    {
+      "question_id": "ENT-001",
+      "question": "SKU AX1-128-BLK 对应什么商品和容量？",
+      "relevant_document_ids": [
+        "bd23f03ba67363866307394c76b0e632"
+      ],
+      "relevant_chunk_ids": [
+        "bd23f03ba67363866307394c76b0e632:0"
+      ],
+      "category": "product_sku",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-002",
+      "question": "请比较两份规则：Aurora X1 的有线充电功率是多少？；同时说明AX1P-256-BLK 是普通版还是 Pro 版？",
+      "relevant_document_ids": [
+        "bd23f03ba67363866307394c76b0e632",
+        "bbb5604e8ff5306613fca43a26d364c6"
+      ],
+      "relevant_chunk_ids": [
+        "bd23f03ba67363866307394c76b0e632:0",
+        "bbb5604e8ff5306613fca43a26d364c6:0"
+      ],
+      "category": "product_sku",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-003",
+      "question": "AX1P-256-BLK 是普通版还是 Pro 版？",
+      "relevant_document_ids": [
+        "bbb5604e8ff5306613fca43a26d364c6"
+      ],
+      "relevant_chunk_ids": [
+        "bbb5604e8ff5306613fca43a26d364c6:0"
+      ],
+      "category": "product_sku",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-004",
+      "question": "Aurora X1 Pro 支持多少瓦无线充电？",
+      "relevant_document_ids": [
+        "bbb5604e8ff5306613fca43a26d364c6"
+      ],
+      "relevant_chunk_ids": [
+        "bbb5604e8ff5306613fca43a26d364c6:0"
+      ],
+      "category": "product_sku",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-005",
+      "question": "NB-N14-I5-16 的内存和硬盘配置是什么？",
+      "relevant_document_ids": [
+        "fde0f72b2efc7daea5dc6bd9e95cb7f6"
+      ],
+      "relevant_chunk_ids": [
+        "fde0f72b2efc7daea5dc6bd9e95cb7f6:0"
+      ],
+      "category": "product_sku",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-006",
+      "question": "请比较两份规则：NovaBook N14 标准版有几个 USB-A 接口？；同时说明哪一个型号是配备 1TB 硬盘的 N14 Air？",
+      "relevant_document_ids": [
+        "fde0f72b2efc7daea5dc6bd9e95cb7f6",
+        "3ae6e9bf4f74887c77cc722de59757da"
+      ],
+      "relevant_chunk_ids": [
+        "fde0f72b2efc7daea5dc6bd9e95cb7f6:0",
+        "3ae6e9bf4f74887c77cc722de59757da:0"
+      ],
+      "category": "product_sku",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-007",
+      "question": "哪一个型号是配备 1TB 硬盘的 N14 Air？",
+      "relevant_document_ids": [
+        "3ae6e9bf4f74887c77cc722de59757da"
+      ],
+      "relevant_chunk_ids": [
+        "3ae6e9bf4f74887c77cc722de59757da:0"
+      ],
+      "category": "product_sku",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-008",
+      "question": "N14 Air 和标准版的重量是否相同？",
+      "relevant_document_ids": [
+        "3ae6e9bf4f74887c77cc722de59757da"
+      ],
+      "relevant_chunk_ids": [
+        "3ae6e9bf4f74887c77cc722de59757da:0"
+      ],
+      "category": "product_sku",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-009",
+      "question": "SP-S2-WHT 的单次续航多久？",
+      "relevant_document_ids": [
+        "0e35027c4527cb003408f3104a1defd7"
+      ],
+      "relevant_chunk_ids": [
+        "0e35027c4527cb003408f3104a1defd7:0"
+      ],
+      "category": "product_sku",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-010",
+      "question": "请比较两份规则：SonicPods S2 有没有主动降噪？；同时说明SP-S2P-WHT 与 SP-S2-WHT 是同一版本吗？",
+      "relevant_document_ids": [
+        "0e35027c4527cb003408f3104a1defd7",
+        "9830811ea94215d3605d6af115c3d9ef"
+      ],
+      "relevant_chunk_ids": [
+        "0e35027c4527cb003408f3104a1defd7:0",
+        "9830811ea94215d3605d6af115c3d9ef:0"
+      ],
+      "category": "product_sku",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-011",
+      "question": "SP-S2P-WHT 与 SP-S2-WHT 是同一版本吗？",
+      "relevant_document_ids": [
+        "9830811ea94215d3605d6af115c3d9ef"
+      ],
+      "relevant_chunk_ids": [
+        "9830811ea94215d3605d6af115c3d9ef:0"
+      ],
+      "category": "product_sku",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-012",
+      "question": "Pro 版耳机的充电盒能增加多少小时续航？",
+      "relevant_document_ids": [
+        "9830811ea94215d3605d6af115c3d9ef"
+      ],
+      "relevant_chunk_ids": [
+        "9830811ea94215d3605d6af115c3d9ef:0"
+      ],
+      "category": "product_sku",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-013",
+      "question": "AP-300 适合多大面积的房间？",
+      "relevant_document_ids": [
+        "abd820aae68b0ff56faaea882e826458"
+      ],
+      "relevant_chunk_ids": [
+        "abd820aae68b0ff56faaea882e826458:0"
+      ],
+      "category": "product_sku",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-014",
+      "question": "请比较两份规则：AP-300 应使用哪个滤芯型号？；同时说明AP-300-FLT 能否安装到 AP-500？",
+      "relevant_document_ids": [
+        "abd820aae68b0ff56faaea882e826458",
+        "5dc65a2d92ead1aad727d1ffa9652c26"
+      ],
+      "relevant_chunk_ids": [
+        "abd820aae68b0ff56faaea882e826458:0",
+        "5dc65a2d92ead1aad727d1ffa9652c26:0"
+      ],
+      "category": "product_sku",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-015",
+      "question": "AP-300-FLT 能否安装到 AP-500？",
+      "relevant_document_ids": [
+        "5dc65a2d92ead1aad727d1ffa9652c26"
+      ],
+      "relevant_chunk_ids": [
+        "5dc65a2d92ead1aad727d1ffa9652c26:0"
+      ],
+      "category": "inventory",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-016",
+      "question": "AP-300-FLT 库存低于多少件会提醒补货？",
+      "relevant_document_ids": [
+        "5dc65a2d92ead1aad727d1ffa9652c26"
+      ],
+      "relevant_chunk_ids": [
+        "5dc65a2d92ead1aad727d1ffa9652c26:0"
+      ],
+      "category": "inventory",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-017",
+      "question": "MX-700 的功率和杯体容量是多少？",
+      "relevant_document_ids": [
+        "06192f2c48573d655515f2aa3f3ddcea"
+      ],
+      "relevant_chunk_ids": [
+        "06192f2c48573d655515f2aa3f3ddcea:0"
+      ],
+      "category": "product_sku",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-018",
+      "question": "料理机连续运行三分钟后需要冷却多久？",
+      "relevant_document_ids": [
+        "06192f2c48573d655515f2aa3f3ddcea"
+      ],
+      "relevant_chunk_ids": [
+        "06192f2c48573d655515f2aa3f3ddcea:1"
+      ],
+      "category": "product_sku",
+      "query_type": "long_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-019",
+      "question": "BM-C20-SLV 的水箱容量是多少？",
+      "relevant_document_ids": [
+        "207257771d1c6cf79367477bf86c26cb"
+      ],
+      "relevant_chunk_ids": [
+        "207257771d1c6cf79367477bf86c26cb:0"
+      ],
+      "category": "product_sku",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-020",
+      "question": "C20 能否使用胶囊咖啡？",
+      "relevant_document_ids": [
+        "207257771d1c6cf79367477bf86c26cb"
+      ],
+      "relevant_chunk_ids": [
+        "207257771d1c6cf79367477bf86c26cb:0"
+      ],
+      "category": "product_sku",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-021",
+      "question": "工作日下午四点前付款的现货订单何时处理？",
+      "relevant_document_ids": [
+        "521599faf70d4bd799206a939d9e9752"
+      ],
+      "relevant_chunk_ids": [
+        "521599faf70d4bd799206a939d9e9752:0"
+      ],
+      "category": "order_processing",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-022",
+      "question": "请比较两份规则：周六支付的普通现货订单什么时候处理？；同时说明PS-AURORA-01 预计哪天发货？",
+      "relevant_document_ids": [
+        "521599faf70d4bd799206a939d9e9752",
+        "79f8cac67eca3951ea12f0adaf00d553"
+      ],
+      "relevant_chunk_ids": [
+        "521599faf70d4bd799206a939d9e9752:0",
+        "79f8cac67eca3951ea12f0adaf00d553:0"
+      ],
+      "category": "order_processing",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-023",
+      "question": "ORD-2026-1048 在待处理状态能否自助取消？",
+      "relevant_document_ids": [
+        "487bde55abbb38efb1995e2ef402568c"
+      ],
+      "relevant_chunk_ids": [
+        "487bde55abbb38efb1995e2ef402568c:0"
+      ],
+      "category": "order_processing",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-024",
+      "question": "订单已经开始拣货后应如何取消？",
+      "relevant_document_ids": [
+        "487bde55abbb38efb1995e2ef402568c"
+      ],
+      "relevant_chunk_ids": [
+        "487bde55abbb38efb1995e2ef402568c:0"
+      ],
+      "category": "order_processing",
+      "query_type": "customer_sop",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-025",
+      "question": "PS-AURORA-01 预计哪天发货？",
+      "relevant_document_ids": [
+        "79f8cac67eca3951ea12f0adaf00d553"
+      ],
+      "relevant_chunk_ids": [
+        "79f8cac67eca3951ea12f0adaf00d553:0"
+      ],
+      "category": "order_processing",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-026",
+      "question": "预售和现货一起结算会分开发货吗？",
+      "relevant_document_ids": [
+        "79f8cac67eca3951ea12f0adaf00d553"
+      ],
+      "relevant_chunk_ids": [
+        "79f8cac67eca3951ea12f0adaf00d553:0"
+      ],
+      "category": "order_processing",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-027",
+      "question": "订单完成后多久还能申请电子普通发票？",
+      "relevant_document_ids": [
+        "194e4206e348956bc0d09223d33497a6"
+      ],
+      "relevant_chunk_ids": [
+        "194e4206e348956bc0d09223d33497a6:0"
+      ],
+      "category": "order_processing",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-028",
+      "question": "申请企业专票需要哪些企业资料？",
+      "relevant_document_ids": [
+        "194e4206e348956bc0d09223d33497a6"
+      ],
+      "relevant_chunk_ids": [
+        "194e4206e348956bc0d09223d33497a6:0"
+      ],
+      "category": "order_processing",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-029",
+      "question": "标准配送通常需要几个工作日？",
+      "relevant_document_ids": [
+        "505659f3ce16f989f44a843eb58bc619"
+      ],
+      "relevant_chunk_ids": [
+        "505659f3ce16f989f44a843eb58bc619:0"
+      ],
+      "category": "shipping",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-030",
+      "question": "请比较两份规则：偏远地区标准配送要增加多少费用和时间？；同时说明加急配送最快多久送达？",
+      "relevant_document_ids": [
+        "505659f3ce16f989f44a843eb58bc619",
+        "b7af704fc2adb799cd8adbae5ebd2fb1"
+      ],
+      "relevant_chunk_ids": [
+        "505659f3ce16f989f44a843eb58bc619:1",
+        "b7af704fc2adb799cd8adbae5ebd2fb1:0"
+      ],
+      "category": "shipping",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-031",
+      "question": "加急配送最快多久送达？",
+      "relevant_document_ids": [
+        "b7af704fc2adb799cd8adbae5ebd2fb1"
+      ],
+      "relevant_chunk_ids": [
+        "b7af704fc2adb799cd8adbae5ebd2fb1:0"
+      ],
+      "category": "shipping",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-032",
+      "question": "超过多少千克不能选择加急服务？",
+      "relevant_document_ids": [
+        "b7af704fc2adb799cd8adbae5ebd2fb1"
+      ],
+      "relevant_chunk_ids": [
+        "b7af704fc2adb799cd8adbae5ebd2fb1:0"
+      ],
+      "category": "shipping",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-033",
+      "question": "冷链商品签收后多久内要放入低温环境？",
+      "relevant_document_ids": [
+        "53f563becbc450538e3af1e3d9173cbb"
+      ],
+      "relevant_chunk_ids": [
+        "53f563becbc450538e3af1e3d9173cbb:0"
+      ],
+      "category": "shipping",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-034",
+      "question": "冷链订单可以送到驿站吗？",
+      "relevant_document_ids": [
+        "53f563becbc450538e3af1e3d9173cbb"
+      ],
+      "relevant_chunk_ids": [
+        "53f563becbc450538e3af1e3d9173cbb:0"
+      ],
+      "category": "shipping",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-035",
+      "question": "跨境配送到新西兰预计多久？",
+      "relevant_document_ids": [
+        "4a2a9aa675a26c9ba75968f06837fc60"
+      ],
+      "relevant_chunk_ids": [
+        "4a2a9aa675a26c9ba75968f06837fc60:0"
+      ],
+      "category": "shipping",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-036",
+      "question": "含电池商品能否使用跨境配送？",
+      "relevant_document_ids": [
+        "4a2a9aa675a26c9ba75968f06837fc60"
+      ],
+      "relevant_chunk_ids": [
+        "4a2a9aa675a26c9ba75968f06837fc60:0"
+      ],
+      "category": "shipping",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-037",
+      "question": "普通商品签收后几天内可退货？",
+      "relevant_document_ids": [
+        "6ea595ac8f9e78a2ee13e99db612c3b0"
+      ],
+      "relevant_chunk_ids": [
+        "6ea595ac8f9e78a2ee13e99db612c3b0:0"
+      ],
+      "category": "returns",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-038",
+      "question": "请比较两份规则：非质量问题退货的寄回运费由谁承担？；同时说明已经激活的手机可以无理由退货吗？",
+      "relevant_document_ids": [
+        "6ea595ac8f9e78a2ee13e99db612c3b0",
+        "b93747cc9e7eeb4a2c5aaa84965bbefc"
+      ],
+      "relevant_chunk_ids": [
+        "6ea595ac8f9e78a2ee13e99db612c3b0:0",
+        "b93747cc9e7eeb4a2c5aaa84965bbefc:0"
+      ],
+      "category": "returns",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-039",
+      "question": "已经激活的手机可以无理由退货吗？",
+      "relevant_document_ids": [
+        "b93747cc9e7eeb4a2c5aaa84965bbefc"
+      ],
+      "relevant_chunk_ids": [
+        "b93747cc9e7eeb4a2c5aaa84965bbefc:0"
+      ],
+      "category": "returns",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-040",
+      "question": "未激活电子产品退货时要核对什么标识？",
+      "relevant_document_ids": [
+        "b93747cc9e7eeb4a2c5aaa84965bbefc"
+      ],
+      "relevant_chunk_ids": [
+        "b93747cc9e7eeb4a2c5aaa84965bbefc:0"
+      ],
+      "category": "returns",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-041",
+      "question": "拆封后的口红能否无理由退货？",
+      "relevant_document_ids": [
+        "1d0698e21a8cbf6170692d3c95e3f5ce"
+      ],
+      "relevant_chunk_ids": [
+        "1d0698e21a8cbf6170692d3c95e3f5ce:0"
+      ],
+      "category": "returns",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-042",
+      "question": "美妆商品运输破损要在多久内提交凭证？",
+      "relevant_document_ids": [
+        "1d0698e21a8cbf6170692d3c95e3f5ce"
+      ],
+      "relevant_chunk_ids": [
+        "1d0698e21a8cbf6170692d3c95e3f5ce:0"
+      ],
+      "category": "returns",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-043",
+      "question": "RMA-260045 是什么类型的编号？",
+      "relevant_document_ids": [
+        "937811de9dfa75d956d037077c4b106f"
+      ],
+      "relevant_chunk_ids": [
+        "937811de9dfa75d956d037077c4b106f:0"
+      ],
+      "category": "after_sales",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-044",
+      "question": "服务中心收到设备后多久完成检测？",
+      "relevant_document_ids": [
+        "937811de9dfa75d956d037077c4b106f"
+      ],
+      "relevant_chunk_ids": [
+        "937811de9dfa75d956d037077c4b106f:0"
+      ],
+      "category": "after_sales",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-045",
+      "question": "手机整机的有限保修期是多久？",
+      "relevant_document_ids": [
+        "58196dedc6f0a104fc614ce8dae35e9f"
+      ],
+      "relevant_chunk_ids": [
+        "58196dedc6f0a104fc614ce8dae35e9f:0"
+      ],
+      "category": "after_sales",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-046",
+      "question": "设备进液是否属于有限保修？",
+      "relevant_document_ids": [
+        "58196dedc6f0a104fc614ce8dae35e9f"
+      ],
+      "relevant_chunk_ids": [
+        "58196dedc6f0a104fc614ce8dae35e9f:1"
+      ],
+      "category": "after_sales",
+      "query_type": "long_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-047",
+      "question": "银卡会员平时每消费一元积几分？",
+      "relevant_document_ids": [
+        "0faaa40a8178020f7549de9d3711dbc7"
+      ],
+      "relevant_chunk_ids": [
+        "0faaa40a8178020f7549de9d3711dbc7:0"
+      ],
+      "category": "membership",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-048",
+      "question": "请比较两份规则：银卡生日月的积分倍率是多少？；同时说明金卡会员每消费一元积几分？",
+      "relevant_document_ids": [
+        "0faaa40a8178020f7549de9d3711dbc7",
+        "82bf21992f4448f3f4075477ef17be36"
+      ],
+      "relevant_chunk_ids": [
+        "0faaa40a8178020f7549de9d3711dbc7:0",
+        "82bf21992f4448f3f4075477ef17be36:0"
+      ],
+      "category": "membership",
+      "query_type": "multi_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-049",
+      "question": "金卡会员每消费一元积几分？",
+      "relevant_document_ids": [
+        "82bf21992f4448f3f4075477ef17be36"
+      ],
+      "relevant_chunk_ids": [
+        "82bf21992f4448f3f4075477ef17be36:0"
+      ],
+      "category": "membership",
+      "query_type": "hard_negative",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-050",
+      "question": "金卡免运费是否包含加急附加费？",
+      "relevant_document_ids": [
+        "82bf21992f4448f3f4075477ef17be36"
+      ],
+      "relevant_chunk_ids": [
+        "82bf21992f4448f3f4075477ef17be36:0"
+      ],
+      "category": "membership",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-051",
+      "question": "NEW30 的使用门槛和优惠金额是多少？",
+      "relevant_document_ids": [
+        "01125418894a69fabcb58a44640d88b8"
+      ],
+      "relevant_chunk_ids": [
+        "01125418894a69fabcb58a44640d88b8:0"
+      ],
+      "category": "promotion",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-052",
+      "question": "NEW30 领取后有效期多久？",
+      "relevant_document_ids": [
+        "01125418894a69fabcb58a44640d88b8"
+      ],
+      "relevant_chunk_ids": [
+        "01125418894a69fabcb58a44640d88b8:0"
+      ],
+      "category": "promotion",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-053",
+      "question": "HOME80 能用于哪类商品？",
+      "relevant_document_ids": [
+        "65bcc76c220a741eecaf64c731dd42a9"
+      ],
+      "relevant_chunk_ids": [
+        "65bcc76c220a741eecaf64c731dd42a9:0"
+      ],
+      "category": "promotion",
+      "query_type": "exact_match",
+      "difficulty": "easy"
+    },
+    {
+      "question_id": "ENT-054",
+      "question": "HOME80 可以和免运费权益一起用吗？",
+      "relevant_document_ids": [
+        "65bcc76c220a741eecaf64c731dd42a9"
+      ],
+      "relevant_chunk_ids": [
+        "65bcc76c220a741eecaf64c731dd42a9:0"
+      ],
+      "category": "promotion",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-055",
+      "question": "银行卡退款审核后多久原路到账？",
+      "relevant_document_ids": [
+        "7c54bcebe31c460cfd72f69e373e41d7"
+      ],
+      "relevant_chunk_ids": [
+        "7c54bcebe31c460cfd72f69e373e41d7:0"
+      ],
+      "category": "payment",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-056",
+      "question": "数字钱包退款通常比银行卡退款快吗？",
+      "relevant_document_ids": [
+        "7c54bcebe31c460cfd72f69e373e41d7"
+      ],
+      "relevant_chunk_ids": [
+        "7c54bcebe31c460cfd72f69e373e41d7:0"
+      ],
+      "category": "payment",
+      "query_type": "semantic_paraphrase",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-057",
+      "question": "未支付订单会预留库存多久？",
+      "relevant_document_ids": [
+        "2f825365bd4905aec2ff851f88207361"
+      ],
+      "relevant_chunk_ids": [
+        "2f825365bd4905aec2ff851f88207361:0"
+      ],
+      "category": "inventory",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-058",
+      "question": "银行转账订单是否在下单时锁定库存？",
+      "relevant_document_ids": [
+        "2f825365bd4905aec2ff851f88207361"
+      ],
+      "relevant_chunk_ids": [
+        "2f825365bd4905aec2ff851f88207361:1"
+      ],
+      "category": "inventory",
+      "query_type": "long_document",
+      "difficulty": "hard"
+    },
+    {
+      "question_id": "ENT-059",
+      "question": "一般在线咨询的首次响应目标是多久？",
+      "relevant_document_ids": [
+        "0bc11b6e0166622d9b8e6e31cbcf6c66"
+      ],
+      "relevant_chunk_ids": [
+        "0bc11b6e0166622d9b8e6e31cbcf6c66:0"
+      ],
+      "category": "customer_service",
+      "query_type": "numeric_query",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "ENT-060",
+      "question": "哪些事件需要标记 P1 并立即升级？",
+      "relevant_document_ids": [
+        "0bc11b6e0166622d9b8e6e31cbcf6c66"
+      ],
+      "relevant_chunk_ids": [
+        "0bc11b6e0166622d9b8e6e31cbcf6c66:1"
+      ],
+      "category": "customer_service",
+      "query_type": "customer_sop",
+      "difficulty": "medium"
+    }
+  ]
+}

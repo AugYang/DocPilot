@@ -1,0 +1,51 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+.envrc
+.agents/
+.codex/
+.idea/
+.vscode/
+.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets.*
+api_keys.*
+*.env
+*.env.local
+*.db
+*.sqlite*
+uploads/
+
+# Local databases
+chroma_db/
+chat_history/
+/data/
+.streamlit/secrets.toml
+*.orig
+*.rej
+
+# Test, logs, and local ingestion state
+.pytest_cache/
+*.log
+md5.text
+md5.*.text
+
+# Generated benchmark reports (keep the directory marker)
+evaluation/reports/*
+!evaluation/reports/.gitkeep

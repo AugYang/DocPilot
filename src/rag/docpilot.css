@@ -1,0 +1,84 @@
+/* DocPilot workspace */
+.stApp {
+  background: radial-gradient(ellipse 44% 48% at 35% 29%, #daedff99, transparent),
+              radial-gradient(ellipse 39% 44% at 65% 34%, #e5deff8c, transparent), #f8f9fc;
+  color:#1d1d1f;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+.stApp :is(h1,h2,h3,p,button,textarea) {font-family:inherit}
+header[data-testid="stHeader"] {display:none}
+.stMainBlockContainer {padding:0 5vw 5rem; max-width:1320px}
+.st-key-nav {padding:21px 0;border-bottom:1px solid #17264612}
+.brand {display:flex;align-items:center;gap:10px;font-size:23px;font-weight:700;letter-spacing:-.8px}
+.st-key-nav [data-testid="stButtonGroup"] > div {background:#101d3610;border-radius:14px;padding:4px}
+.st-key-nav [data-testid="stButtonGroup"] button {
+  border:0!important;border-radius:11px!important;padding:6px 24px;color:#535864;
+  background:transparent;min-height:34px;font-weight:500;
+}
+.st-key-nav [data-testid="stButtonGroup"] button[aria-checked=true] {background:white!important;color:#12151b!important;box-shadow:0 2px 5px #17223e1a}
+.brand:before {content:"";width:31px;height:31px;border-radius:9px;background:linear-gradient(145deg,#46baff,#0655ee);box-shadow:0 3px 6px #0065ec24}
+.brand:after {content:"";position:absolute;margin-left:10px;width:11px;height:15px;border-radius:2px;background:white;box-shadow:-3px 3px #ffffff8a;transform:rotate(9deg)}
+.stApp .stButton button {border:1px solid #12244b12;background:#ffffffcd;border-radius:24px;padding:9px 17px;
+  color:#313745;box-shadow:0 2px 5px #121b3805;transition:box-shadow .2s,background .2s}
+.stApp .stButton button:hover {background:white;box-shadow:0 4px 14px #24397413;color:#0066d3}
+.stApp .stButton button p {font-size:14px}
+.stApp .stButton [data-testid=stIconMaterial] {color:#0877f9}
+.st-key-workspace {max-width:790px;margin:auto;padding-top:24px}
+.hero {text-align:center;padding:clamp(8px,3vh,48px) 0 20px}
+.st-key-history [data-baseweb=select] > div {border-radius:15px;background:#ffffffb8}
+.stApp [class*="st-key-delete_"] button,
+.stApp [class*="st-key-delete_"] button [data-testid=stIconMaterial] {color:#c82931}
+.st-key-confirm_delete button {background:#cf2832!important;color:white!important}
+.hero img {width:164px;filter:drop-shadow(0 15px 22px #4c7ee428)}
+.hero h1,.library h1 {margin:0;font-size:clamp(34px,4vw,48px);font-weight:700;letter-spacing:-1.6px;padding:12px 0;line-height:1.25}
+.hero p,.library,.hint,.blank {color:#666e7f}
+.hero p {margin:0;line-height:1.6}
+.hint,.blank {font-size:14px;text-align:center;padding:22px 0}
+.st-key-workspace [data-testid=stChatInput] {
+  background:#fff;border:1px solid #ffffffda;border-radius:26px;padding:12px 16px;
+  box-shadow:0 12px 40px #293f7310,0 2px 7px #19345a0a,0 0 0 1px #5b71ad14;
+}
+.st-key-workspace [data-testid=stChatInput] > div {background:white;border:0;box-shadow:none}
+.st-key-workspace [data-testid=stChatInput]:focus-within {outline:3px solid #1886ff40}
+.st-key-workspace [data-testid=stChatInput] textarea {color:#1d1d1f;background:white;font-size:17px}
+.st-key-workspace [data-testid=stChatInput] button {background:#087aff;color:white;border-radius:50%}
+.st-key-workspace [data-testid=stChatInput] button:disabled {background:#e3e7ef;color:#8994a4}
+.st-key-ideas {padding-top:10px}
+.st-key-workspace [data-testid=stChatMessage] {border-radius:20px;padding:18px;background:#ffffffbc}
+.st-key-workspace [data-testid=stChatMessage]:has([aria-label*="user"]) {background:#e5efff}
+.library {padding:6px 0 12px}
+.library h1 {font-size:36px;color:#1d1d1f}
+.st-key-upload,[class*="st-key-doc_"],.blank {
+  background:#ffffffdf;border-radius:22px;border:1px solid #25375c0b;
+  box-shadow:0 5px 22px #293d6a08;padding:18px 22px
+}
+.st-key-upload {padding:24px;margin-bottom:12px}
+.st-key-upload [data-testid=stFileUploaderDropzone] {background:#f3f7ff;border:1px dashed #a7c7f2;border-radius:16px;padding:20px}
+.st-key-upload .stButton button,.st-key-upload .stButton button:hover {background:#007aff;color:white}
+.st-key-upload .stButton [data-testid=stIconMaterial] {color:white}
+.st-key-workspace h3 {font-size:20px}
+.row {display:flex;align-items:center;gap:16px;overflow-wrap:anywhere;font-weight:500}
+.row b {color:#1469d9;background:#eaf3ff;font-size:12px;padding:14px 0;border-radius:12px;min-width:46px;text-align:center}
+.row small {display:block;color:#707888;font-size:13px;margin-top:4px;font-weight:400}
+.row span {margin-left:auto;font-size:13px;padding:5px 11px;border-radius:24px;white-space:nowrap}
+.ok {color:#137446;background:#e3f8ee}
+.bad {color:#b32429;background:#ffebed}
+.wait {color:#835510;background:#fff4de}
+@media(max-width:650px){
+  .stMainBlockContainer {padding:0 16px 45px}
+  .st-key-nav {padding:14px 0}
+  .brand {font-size:18px;gap:6px}
+  .st-key-nav [data-testid="stButtonGroup"] button {padding:4px 8px}
+  .st-key-nav [data-testid="stButtonGroup"] p {font-size:13px}
+  .st-key-new button p,.row b {display:none}
+  .st-key-new .stButton button {padding:8px}
+  .hero {padding-top:3vh}
+  .hero img {width:125px}
+  .hero p {font-size:14px}
+  .st-key-ideas .stButton button {padding:7px 10px}
+  .st-key-ideas [data-testid=stIconMaterial] {display:none}
+  .row {gap:6px;font-size:14px}
+  [class*="st-key-delete_"] button p {display:none}
+  .stApp [class*="st-key-delete_"] button {padding:8px}
+  .st-key-upload,[class*="st-key-doc_"] {padding:14px}
+}

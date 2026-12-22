@@ -1,0 +1,30 @@
+services:
+  api:
+    build: .
+    env_file: [.env]
+    environment:
+      CHROMA_PERSIST_DIRECTORY: /app/data/chroma_db
+      SQLITE_PATH: /app/${SQLITE_PATH:-data/docpilot.db}
+      OLLAMA_BASE_URL: ${OLLAMA_DOCKER_URL:-http://host.docker.internal:11434}
+      CHAT_HISTORY_DIRECTORY: /app/data/chat_history
+      MD5_RECORD_PATH: /app/data/${MD5_RECORD_PATH:-md5.text}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: [docpilot_data:/app/data]
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+  streamlit:
+    build: .
+    env_file: [.env]
+    environment:
+      DOCPILOT_API_URL: http://api:8000
+    command: ["streamlit", "run", "src/rag/app_api.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    depends_on:
+      api:
+        condition: service_healthy
+    ports: ["127.0.0.1:8501:8501"]
+volumes:
+  docpilot_data:

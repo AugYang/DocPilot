@@ -1,0 +1,21 @@
+【Synthetic Benchmark / 非真实业务数据】
+
+# SonicPods S2 Pro 耳机
+
+本文档仅用于 DocPilot Enterprise Benchmark V2 检索实验。
+
+## 核心规则
+
+SKU SP-S2P-WHT 是白色 Pro 版，单次续航 8 小时。
+
+## 操作说明
+
+客服应先核对用户、订单或产品标识，再依据本页明确规则答复。
+
+## 补充规则
+
+SonicPods S2 Pro 支持主动降噪，充电盒提供额外 24 小时续航。
+
+## 版本
+
+基准版本：2.0.0。
